@@ -1,0 +1,14 @@
+.container{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+    padding: 3px;
+    margin: 4px;
+    color: black;
+}
+h1{
+     display:flex;
+    justify-content: center;
+    align-items: center;
+}
